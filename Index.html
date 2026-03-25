@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ของขวัญลิงก์เซอร์ไพรส์ 💖</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: linear-gradient(#ffe6eb, #fff);
+  text-align: center;
+}
+
+header {
+  padding: 40px 20px;
+}
+
+h1 {
+  color: #ff4d6d;
+}
+
+p {
+  color: #555;
+}
+
+button {
+  background: #ff4d6d;
+  color: white;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 30px;
+  font-size: 16px;
+  margin-top: 15px;
+}
+
+.card {
+  background: white;
+  margin: 15px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* รูปแบบ grid */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+/* หัวใจลอย */
+.heart {
+  position: fixed;
+  bottom: -10px;
+  color: #ff4d6d;
+  animation: floatUp 5s linear infinite;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(-100vh); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>💖 ของขวัญแทนใจ……ในวันที่ไกลกัน 💖</h1>
+  <p>บางคำพูด...พูดออกไปตรง ๆ ไม่ได้<br>แต่คุณสามารถส่งลิงก์นี้แทนได้ 💌</p>
+  <button onclick="order()">แอดLINEเพื่อสั่งทำ 💖</button>
+  <p>⏰ใช้เวลาจัดทำประมาณ 1–2 วัน</p>
+</header>
+
+<div class="card">
+  <h2>📸 ความทรงจำของคุณ</h2>
+
+  <div class="gallery">
+    <img src="photo1.jpg">
+    <img src="photo2.jpg">
+    <img src="photo3.jpg">
+    <img src="photo4.jpg">
+  </div>
+
+</div>
+
+<div class="card">
+  <h2>🎁 สิ่งที่คุณจะได้</h2>
+  <p>💖 เพลงของคุณ</p>
+  <p>📸 รูปภาพความทรงจำ</p>
+  <p>💌 จดหมายถึงคนพิเศษ</p>
+  <p>🎯 เกม + 🎡 วงล้อ + ⏳ นับถอยหลัง</p>
+</div>
+
+<div class="card">
+  <h2>💰 ราคา</h2>
+  <p>Basic: 129บาท</p>
+</div>
+
+<div class="card">
+  <h2>💬 เสียงจากลูกค้า</h2>
+  <p>“แฟนเราประทับใจมากเลย 🥺💖”</p>
+  <p>“ไม่คิดว่าแค่ลิงก์จะมีความหมายขนาดนี้”</p>
+  <p>“น่ารักมากกก คุ้มสุด ๆ”</p>
+  <p>“คิดถึงเมื่อไหร่ก็เปิดดูได้ตลอด 💖”</p>
+</div>
+
+<div class="card">
+  <h2>🎁 ตัวอย่างผลงาน</h2>
+  <div class="gallery">
+    <img src="sample1.jpg">
+    <img src="sample2.jpg">
+    <img src="sample3.jpg">
+    <img src="sample4.jpg">
+  </div>
+</div>
+
+<script>
+function order() {
+  window.location.href = "https://line.me/"; // https://lin.ee/Ud7WMd0h
+}
+
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerText = "💖";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (Math.random() * 20 + 10) + "px";
+  document.body.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 5000);
+}
+
+setInterval(createHeart, 300);
+</script>
+
+</body>
+</html>
